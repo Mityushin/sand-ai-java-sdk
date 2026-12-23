@@ -4,13 +4,13 @@
 
 ## Подключение
 
-В каталоге SDK выполните `mvn install`. В приложении добавьте зависимость:
+В приложении добавьте зависимость:
 
 ```xml
 <dependency>
   <groupId>io.github.mityushin</groupId>
   <artifactId>sand-ai-java-sdk</artifactId>
-  <version>0.1.0-SNAPSHOT</version>
+  <version>0.1.0</version>
 </dependency>
 ```
 

@@ -6,13 +6,13 @@ An unofficial Java 17+ client for [Sand AI](https://platform.sand.ai/docs/get-st
 
 ## Installation
 
-Run `mvn clean install` in this repository to install the development snapshot locally. Add this dependency to your project:
+Add this dependency to your project:
 
 ```xml
 <dependency>
   <groupId>io.github.mityushin</groupId>
   <artifactId>sand-ai-java-sdk</artifactId>
-  <version>0.1.0-SNAPSHOT</version>
+  <version>0.1.0</version>
 </dependency>
 ```
 

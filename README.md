@@ -82,3 +82,9 @@ Before completion the result stream may be partial or empty. Parse individual li
 For Spring Boot, see [Spring AI Sand AI](https://github.com/Mityushin/spring-ai-sand-ai).
 
 Licensed under the [MIT License](LICENSE).
+
+## Development
+
+Run `mvn verify` to check Java formatting, run tests and build the binary, source and Javadoc JARs. Use `mvn spring-javaformat:apply` to format Java and `python3 tools/format_pom.py --check` to check the POM.
+
+The optional `release` profile requires release versions, GPG signing and Maven Central credentials. Normal builds do not publish artifacts.
